@@ -1,8 +1,8 @@
-# Vaultly — FinPlan Mobile App Prototype
+# Vaultly — Personal Finance Mobile App Prototype
 
-An interactive, production-ready portfolio prototype of **Vaultly (FinPlan)** — a personal finance and digital banking mobile app translated from Figma into Next.js, TypeScript, Tailwind CSS, and Framer Motion.
+An interactive, production-ready portfolio prototype of **Vaultly** — a personal finance and digital banking mobile app translated from Figma into Next.js, TypeScript, Tailwind CSS, and Framer Motion.
 
-**Live Demo:** [https://vaultly-finplan-showcase.vercel.app](https://vaultly-finplan-showcase.vercel.app)
+**Live Demo:** [https://vaultly-showcase.vercel.app](https://vaultly-showcase.vercel.app)
 
 ---
 

@@ -195,7 +195,7 @@ export function PortfolioShowcase({ children }: { children: React.ReactNode }) {
               <div className="flex items-center gap-2">
                 <span className="text-sm font-semibold tracking-tight text-white">Vaultly</span>
                 <span className="rounded-full bg-[#793de2]/20 px-2 py-0.5 text-[11px] font-medium text-[#c4b5fd] ring-1 ring-[#793de2]/40">
-                  FinPlan · 1440×1080 Showcase
+                  1440×1080 Showcase
                 </span>
               </div>
               <p className="text-[11px] text-white/50">
