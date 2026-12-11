@@ -1,0 +1,12 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="100" height="99.5238" viewBox="0 0 100 99.5238" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Wallet logo">
+<path id="Vector" d="M10 32.8571L65 2.85714C78.3333 -3.80952 86.6667 1.19048 90 17.8571L91.6667 36.1905H80L78.3333 19.5238C77.2222 12.8571 73.3333 11.1905 66.6667 14.5238L28.3333 32.8571H10Z" fill="white"/>
+<path id="Vector_2" d="M85 27.8572H15C6.71573 27.8572 0 34.5729 0 42.8572V84.5238C0 92.8081 6.71573 99.5238 15 99.5238H85C93.2843 99.5238 100 92.8081 100 84.5238V42.8572C100 34.5729 93.2843 27.8572 85 27.8572Z" fill="url(#paint0_linear_0_68)"/>
+<path id="Vector_3" d="M79.1666 71.3572C83.4008 71.3572 86.8333 67.9247 86.8333 63.6905C86.8333 59.4563 83.4008 56.0239 79.1666 56.0239C74.9325 56.0239 71.5 59.4563 71.5 63.6905C71.5 67.9247 74.9325 71.3572 79.1666 71.3572Z" fill="#642CBE"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_68" x1="0" y1="27.8572" x2="10.4681" y2="100.89" gradientUnits="userSpaceOnUse">
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+</defs>
+</svg>
